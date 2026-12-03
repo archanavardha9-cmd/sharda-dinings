@@ -225,11 +225,23 @@ export default function Footer({ onOpenEnquiry, footerRef }) {
 
       {/* Bottom Sub-footer */}
       <div className="border-t border-white/5 py-5 px-4 sm:px-6 lg:px-8 text-center text-[11px] text-[#FAF7F2]/50">
-        <p>
-          © {new Date().getFullYear()} Sharda Dinings, Gorakhpur. All rights
-          reserved. Multi-Cuisine Restaurant · Olive Cafe · Banquets · Boutique
-          Hotel.
-        </p>
+        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+          <p>
+            © {new Date().getFullYear()} Sharda Dinings, Gorakhpur. All rights
+            reserved. Multi-Cuisine Restaurant · Olive Cafe · Banquets · Boutique
+            Hotel.
+          </p>
+          <p className="shrink-0">
+            <a
+              href="https://web.vardha.live"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#D4AF37]/85 hover:text-[#D4AF37] underline underline-offset-2 transition-colors"
+            >
+              Designed and Developed by Vardha Links
+            </a>
+          </p>
+        </div>
       </div>
     </footer>
   );
