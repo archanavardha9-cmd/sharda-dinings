@@ -238,7 +238,7 @@ export default function Footer({ onOpenEnquiry, footerRef }) {
               rel="noopener noreferrer"
               className="text-[#D4AF37]/85 hover:text-[#D4AF37] underline underline-offset-2 transition-colors"
             >
-              Designed and Developed by Vardha Links
+              Designed and Developed by Vardha Technologies
             </a>
           </p>
         </div>
